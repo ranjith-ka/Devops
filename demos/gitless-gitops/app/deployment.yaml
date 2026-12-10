@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: demo
+  namespace: gitless-demo
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: demo
+  template:
+    metadata:
+      labels:
+        app: demo
+    spec:
+      containers:
+        - name: demo
+          image: busybox:1.37.0
+          command: ["sh", "-c", "echo \"$DEMO_VERSION\" >/tmp/version; exec sleep 3600"]
+          env:
+            - name: DEMO_VERSION
+              value: DEMO_RELEASE
