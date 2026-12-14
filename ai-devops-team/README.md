@@ -6,6 +6,9 @@ Start with [project context](docs/chatgpt-context.md), then read the
 [implementation plan](docs/plan.md). No runnable agent configuration or
 infrastructure has been created yet.
 
+The [AI-assisted DevOps roadmap](docs/ai-assisted-devops-roadmap.md) adds a 90-day
+read-only incident-triage pilot, decision rights, and a scorecard.
+
 ## Intended workflow
 
 Request → coordinator plan → specialist tasks → integration → QA and security
