@@ -4,6 +4,8 @@
 
 My long-term career goal is to evolve from DevOps and platform engineering into an AI Platform Engineering / AI Infrastructure leadership role similar to organizations like Adobe Express, OpenAI, Anthropic, or Microsoft AI.
 
+A practical companion is the [AI-assisted DevOps operating model and 90-day roadmap](ai-devops-team/docs/ai-assisted-devops-roadmap.md), which turns these learning areas into a measurable incident-triage pilot.
+
 This roadmap focuses on:
 
 - AI platform engineering
